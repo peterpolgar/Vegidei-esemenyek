@@ -127,7 +127,12 @@ Bizonyíték
 
 ### Hol tartunk a prófétikus időben?
 
+<details><summary>
 Tudjuk azt, hogy az utolsó bibliai idői prófécia 1844-ben teljesedett be, ezért 1844-től fogva végidőben élünk.
+</summary>
+"És az angyal, akit láték állani a tengeren és a földön, felemelé kezét az égre, és megesküvék arra, aki örökkön-örökké él… hogy idő többé nem lészen. (Jel 10:5–6) {CTr 344.1}"<br>
+"Ez az idő, amelyet az Angyal ünnepélyes esküvel kijelent, nem e világ történelmének vége, sem a kegyelemidő vége, hanem a prófétai időé, amely Urunk adventjét előzi meg. Vagyis a nép nem kap újabb üzenetet meghatározott időről. Ezen 1842-től 1844-ig terjedő időszak után a prófétai idő nem követhető meghatározottan. A leghosszabb számítás 1844 őszéig ér. {CTr 344.5}"
+</details>
 
 Jelenleg valahol 1844 és a vasárnaptörvény bevezetése között vagyunk.
 
@@ -141,49 +146,150 @@ Mi adventisták a nevünk alapján advent várók vagyunk. Tudjuk, hogy előbb-u
 
 A természetfeletti lények létezése még nem nyilvános, ezért a világon még - főleg Európában - az ateizmus / szekularizmus az uralkodó nézet, ezért (is) tudnak még úgy érvelni az ateisták, hogy nem látnak bizonyítékokat Isten vagy az angyalok létezésére. Az európai vezetés szinte teljesen szekuláris alapokon nyugszik, még a látszólag keresztény vezetésű országoknál is. Viszont az Amerikai Egyesült Államokban (AEÁ-ban) a keresztény vallás felemelését célzó, az állam-egyház egyesülést szorgalmazó, vasárnaptörvényt pedzegető párt jutott hatalomra, többségben vannak a legfelsőbb bíróságban, a szenátusban és a képviselőházban, de nem túlnyomó többségben.
 
+Továbbá, figyelve az amerikai történéseket, egyre inkább úgy tűnik, hogy a végidei események elkezdődtek. Az előbbi kijelentés alátámasztásához cikkek és videók lettek összeszedve az alábbi témakörökre bontva (kattints az adott témakörre a kibontáshoz, azaz a linkek megtekintéséhez):
+
 <details><summary>
-Továbbá, figyelve az amerikai történéseket, egyre inkább úgy tűnik, hogy a végidei események elkezdődtek, de hogy visszafordíthatatlanul vagy sem, ez kérdés.
-</summary>
 <b>Keresztény megújulás Amerikában</b><br>
+</summary>
 <ul>
-  <li><a href="https://youtu.be/rASemG7fO2g?si=eCgKHQa9zEsYteod">More young people are turning to Jesus and filling pews</a></li>
-  <li><a href="https://www.patreon.com/posts/new-release-for-153917701?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share">New Release: Calls for National "Revivals" Will Set the Stage for Sunday Laws | The Truth Project 33</a></li>
-  <li><a href="https://youtu.be/Xcd5vKzgWO8?si=rr3Vxo9f9mJbeIas">Is Fox Promoting Spiritualism and Preparing the World for Deception?</a></li>
-  <li><a href="https://github.com/peterpolgar/Vegidei-esemenyek/blob/main/matthew_schanche_revival_in_gen_z_2025_dec_5.md">False Revivals Are Coming to America Sparked by Gen Z: Feel-Good Christianity and the Forgotten Law of God</a></li>
-  <li><a href="https://youtu.be/8gTLBZ4q3gw?si=t-nW2gS3U265qJGW">Revival Among America's Next Generation | Faith Nation - December 31, 2025 - CBN News</a></li>
-  <li><a href="https://adventmessenger.org/trumps-easter-message-links-rising-sunday-worship-to-national-greatness-and-the-return-of-religion/">Donald Trump: “To be a great nation, you must have religion, and you must have God. In churches across the nation on Sunday the pews will be fuller, younger, and more faithful than they have in many, many years. <b>Religion is growing again in our country for the first time in decades.</b> Happy Easter to all.”</a></li>
-  <li><a href="https://adventmessenger.org/donald-trumps-state-of-the-union-speech-there-has-been-a-tremendous-renewal-in-religion-faith-and-christianity/">Donald Trump’s State of the Union Speech: “There Has Been a Tremendous Renewal in Religion, Faith, and Christianity”</a></li>
-  <li><a href="https://github.com/peterpolgar/Vegidei-esemenyek/blob/main/Gemini_szerint_is_van_kereszteny_megujulas_az_USA-ban_nem_olyan_regota.md">Gemini szerint is van keresztény megújulás az USA-ban nem olyan régóta</a></li>
+  <li><a href="https://adventmessenger.org/fox-news-reports-that-a-christian-revival-is-surging-across-america/">2026. aug. 22. | Fox News Reports that a Christian Revival is Surging Across America</a></li>
+  <li><a href="https://adventmessenger.org/donald-trump-praises-christianitys-tremendous-comeback/">2026. máj. 22. | Donald Trump Praises Christianity’s “Tremendous” Comeback</a></li>
+  <li><a href="https://youtu.be/rspmUy06noE?si=8pvYscSJTfhJY3C1">2026. ápr. 18. | The Bible Warned About This Revival | with Dr. Eric Walsh</a></li>
+  <li><a href="https://youtu.be/rASemG7fO2g?si=eCgKHQa9zEsYteod">2026. ápr. 04. | More young people are turning to Jesus and filling pews</a></li>
+  <li><a href="https://adventmessenger.org/trumps-easter-message-links-rising-sunday-worship-to-national-greatness-and-the-return-of-religion/">2026. ápr. 03. | Donald Trump: “To be a great nation, you must have religion, and you must have God. In churches across the nation on Sunday the pews will be fuller, younger, and more faithful than they have in many, many years. <b>Religion is growing again in our country for the first time in decades.</b> Happy Easter to all.”</a></li>
+  <li><a href="https://www.patreon.com/posts/new-release-for-153917701?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share">2026. márc. 25 | New Release: Calls for National "Revivals" Will Set the Stage for Sunday Laws | The Truth Project 32</a></li>
+  <li><a href="https://github.com/peterpolgar/Vegidei-esemenyek/blob/main/Gemini_szerint_is_van_kereszteny_megujulas_az_USA-ban_nem_olyan_regota.md">2026. márc. 02. | Gemini szerint is van keresztény megújulás az USA-ban nem olyan régóta</a></li>
+  <li><a href="https://adventmessenger.org/donald-trumps-state-of-the-union-speech-there-has-been-a-tremendous-renewal-in-religion-faith-and-christianity/">2026. febr. 25. | Donald Trump’s State of the Union Speech: “There Has Been a Tremendous Renewal in Religion, Faith, and Christianity”</a></li>
+  <li><a href="https://youtu.be/Xcd5vKzgWO8?si=rr3Vxo9f9mJbeIas">2026. jan. 20. | Is Fox Promoting Spiritualism and Preparing the World for Deception?</a></li>
+  <li><a href="https://youtu.be/8gTLBZ4q3gw?si=t-nW2gS3U265qJGW">2025. dec. 31. | Revival Among America's Next Generation | Faith Nation - December 31, 2025 - CBN News</a></li>
+  <li><a href="https://github.com/peterpolgar/Vegidei-esemenyek/blob/main/matthew_schanche_revival_in_gen_z_2025_dec_5.md">2025. dec. 05. | False Revivals Are Coming to America Sparked by Gen Z: Feel-Good Christianity and the Forgotten Law of God</a></li>
 </ul>
+</details>
+
+<details><summary>
 <b>Vasárnapi pihenőnap, vasárnaptörvény kezdeményezések</b><br>
+</summary>
 <ul>
-  <li><a href="https://www.nadadventist.org/news/sunday-rest-proposal-raises-troubling-religious-liberty-concerns">Sunday Rest Proposal Raises Troubling Religious Liberty Concerns</a></li>
-  <li><a href="https://adventmessenger.org/kevin-roberts-says-the-heritage-foundations-new-saving-america-document-has-been-well-received-by-the-trump-administration">Kevin Roberts Says the Heritage Foundation’s New “Saving America” Document Has Been Well Received by the Trump Administration</a></li>
-  <li><a href="https://adventmessenger.org/pope-leo-xiv-backs-catholic-efforts-in-the-u-s-to-recover-sunday-as-the-sacred-day-of-rest-worship-and-healing/">Pope Leo XIV Backs Catholic Efforts in the U.S. to “Recover Sunday” as the Sacred Day of Rest, Worship, and Healing</a></li>
-  <li><a href="https://adventmessenger.org/a-call-to-revive-sunday-laws-prominent-methodist-bishop-says-they-helped-fill-the-pews/">A Call to Revive Sunday Laws: Prominent Methodist Bishop Says They Helped Fill the Pews</a></li>
-  <li><a href="https://adventmessenger.org/2026-presbyterian-study-on-christian-politics-says-sunday-openings-are-an-act-of-tyranny-and-magistrates-are-duty-bound-to-impose-sabbath-closing-laws/">2026 Presbyterian Study on Christian Politics Says Sunday Openings are an “Act of Tyranny” and Magistrates are “Duty-Bound” to Impose Sabbath Closing Laws</a></li>
-  <li><a href="https://adventmessenger.org/national-catholic-authority-the-loss-of-sunday-has-led-to-a-decline-in-gender-equality-family-cohesion-and-the-public-good-its-time-to-free-this-day-up/">National Catholic Authority: The Loss of Sunday Has Led to a Decline in Gender Equality, Family Cohesion, and the Public Good—It’s Time to Free This Day Up</a></li>
-  <li><a href="https://adventmessenger.org/cardinal-timothy-dolan-its-time-to-get-back-to-no-unnecessary-work-on-sunday/">Cardinal Timothy Dolan: “It’s Time to Get Back to No Unnecessary Work on Sunday”</a></li>
-  <li><a href="https://adventmessenger.org/the-economic-times-sunday-is-the-lords-day-and-the-universal-pause-button/">The Economic Times: Sunday is the Lord’s Day and the Universal Pause Button</a></li>
-  <li><a href="https://adventmessenger.org/the-news-media-pushes-for-a-return-to-sunday-shutdowns/">The News Media Pushes for a Return to Sunday Shutdowns</a></li>
-  <li><a href="https://adventmessenger.org/sunday-is-now-the-common-ground-bringing-churches-government-leaders-and-the-media-together-to-advance-shared-causes/">Sunday Is Now the Common Ground Bringing Churches, Government Leaders, and the Media Together to Advance Shared Causes</a></li>
-  <li><a href="https://youtu.be/BauiRkQ7zlc?si=6x7uXFKZd-KCllm3">The Coming Sunday Law | EYES ON THE TIMES | Marie Dias</a></li>
-  <li>Nem aktuális esemény, de érdekesség: <a href="https://youtu.be/PQyhReLNwig?si=EvHAcoZQpx87EC7b">The Document Rome Hoped You’d Never See: The Coming One World Religion | TTP 25</a></li>
+  <li><a href="https://youtu.be/VucnUjd4ioI?si=GriKCdhTh3mDtzwM">2026. okt. 10. | Trump’s Campaign Ad on Restoring America States that God Wants Him in Church on Sunday!</a></li>
+  <li><a href="https://adventmessenger.org/catholic-diocese-transfers-the-sabbath-blessings-to-sunday/">2026. szep. 11. | Catholic Diocese Transfers the Sabbath Blessings to Sunday</a></li>
+  <li><a href="https://adventmessenger.org/sunday-rest-advances-through-the-vaticans-global-ecological-framework/">2026. szep. 06. | Sunday Rest Advances Through the Vatican’s Global Ecological Framework</a></li>
+  <li><a href="https://adventmessenger.org/the-secular-media-calls-sunday-the-sabbath-and-the-complete-day-of-rest-2/">2026. aug. 25. | The Secular Media Calls Sunday the “Sabbath” and the “Complete Day of Rest”</a></li>
+  <li><a href="https://adventmessenger.org/pope-leos-call-to-sanctify-sunday-is-stirring-catholic-labor-unions-in-europe-to-secure-material-conditions-for-sunday-rest/">2026. aug. 17. | Pope Leo’s Call to Sanctify Sunday is Stirring Catholic Labor Unions in Europe to Secure “Material Conditions” for Sunday Rest</a></li>
+  <li><a href="https://adventmessenger.org/pope-leo-xiv-calls-for-sunday-to-be-sanctified-and-urges-workers-to-attend-mass-on-that-day/">2026. aug. 12. | Pope Leo XIV Calls for Sunday to be Sanctified and Urges Workers to Attend Mass on that Day</a></li>
+  <li><a href="https://adventmessenger.org/rome-calls-for-governments-to-sanctify-sunday-through-civil-legislation/">2026. jún. 03. | Rome Calls for Governments to “Sanctify Sunday” Through Civil Legislation</a></li>
+  <li><a href="https://adventmessenger.org/national-u-s-survey-ranks-neighborhoods-that-have-the-best-sunday-rest-and-leisure/">2026. jún. 01. | National U.S. Survey Ranks Neighborhoods that have the Best Sunday Rest and Leisure</a></li>
+  <li><a href="https://adventmessenger.org/rededicate-2026-cardinal-dolan-links-the-sabbath-and-the-common-good-to-our-american-identity/">2026. máj. 18. | Rededicate 250: Cardinal Dolan Links the Sabbath and the Common Good to our American Identity</a></li>
+  <li><a href="https://adventmessenger.org/headline-trump-becomes-first-u-s-president-to-call-for-national-shabbat/">2026. máj. 06. | Headline: “Trump Becomes First U.S. President to Call for National Shabbat”</a></li>
+  <li><a href="https://adventmessenger.org/cardinal-timothy-dolan-claims-the-miracle-you-need-to-ignite-your-spiritual-life-is-sunday-mass/">2026. máj. 04. | Cardinal Timothy Dolan Claims the Miracle You Need to Ignite Your Spiritual Life is Sunday Mass</a></li>
+  <li><a href="https://adventmessenger.org/the-catholic-diocese-of-green-bay-urges-businesses-to-close-on-sundays-so-people-can-attend-church-for-worship/">2026 ápr. 24. | The Catholic Diocese of Green Bay Urges Businesses to Close on Sundays so People can Attend Church for Worship</a></li>
+  <li><a href="https://adventmessenger.org/pope-leo-xiv-is-pushing-sunday-as-the-focal-point-of-spiritual-life/">2026. ápr. 16. | Pope Leo XIV is Pushing Sunday as the Focal Point of Spiritual Life</a></li>
+  <li><a href="https://adventmessenger.org/pope-leo-xiv-backs-catholic-efforts-in-the-u-s-to-recover-sunday-as-the-sacred-day-of-rest-worship-and-healing/">2026. ápr. 12. | Pope Leo XIV Backs Catholic Efforts in the U.S. to “Recover Sunday” as the Sacred Day of Rest, Worship, and Healing</a></li>
+  <li><a href="https://adventmessenger.org/a-call-to-revive-sunday-laws-prominent-methodist-bishop-says-they-helped-fill-the-pews/">2026. márc. 05. | A Call to Revive Sunday Laws: Prominent Methodist Bishop Says They Helped Fill the Pews</a></li>
+  <li><a href="https://adventmessenger.org/2026-presbyterian-study-on-christian-politics-says-sunday-openings-are-an-act-of-tyranny-and-magistrates-are-duty-bound-to-impose-sabbath-closing-laws/">2026. márc. 03. | 2026 Presbyterian Study on Christian Politics Says Sunday Openings are an “Act of Tyranny” and Magistrates are “Duty-Bound” to Impose Sabbath Closing Laws</a></li>
+  <li><a href="https://adventmessenger.org/national-catholic-authority-the-loss-of-sunday-has-led-to-a-decline-in-gender-equality-family-cohesion-and-the-public-good-its-time-to-free-this-day-up/">2026. febr. 20. | National Catholic Authority: The Loss of Sunday Has Led to a Decline in Gender Equality, Family Cohesion, and the Public Good—It’s Time to Free This Day Up</a></li>
+  <li><a href="https://adventmessenger.org/cardinal-timothy-dolan-its-time-to-get-back-to-no-unnecessary-work-on-sunday/">2026. febr. 18. | Cardinal Timothy Dolan: “It’s Time to Get Back to No Unnecessary Work on Sunday”</a></li>
+  <li><a href="https://adventmessenger.org/the-economic-times-sunday-is-the-lords-day-and-the-universal-pause-button/">2026. febr. 16. | The Economic Times: Sunday is the Lord’s Day and the Universal Pause Button</a></li>
+  <li><a href="https://adventmessenger.org/the-news-media-pushes-for-a-return-to-sunday-shutdowns/">2026. febr. 13. | The News Media Pushes for a Return to Sunday Shutdowns</a></li>
+  <li><a href="https://adventmessenger.org/kevin-roberts-says-the-heritage-foundations-new-saving-america-document-has-been-well-received-by-the-trump-administration">2026. jan. 27. | Kevin Roberts Says the Heritage Foundation’s New “Saving America” Document Has Been Well Received by the Trump Administration</a></li>
+  <li><a href="https://adventmessenger.org/sunday-is-now-the-common-ground-bringing-churches-government-leaders-and-the-media-together-to-advance-shared-causes/">2026. jan. 20. | Sunday Is Now the Common Ground Bringing Churches, Government Leaders, and the Media Together to Advance Shared Causes</a></li>
+  <li><a href="https://www.nadadventist.org/news/sunday-rest-proposal-raises-troubling-religious-liberty-concerns">2026. jan. 18. | Sunday Rest Proposal Raises Troubling Religious Liberty Concerns</a></li>
+  <li>Nem aktuális esemény, de érdekesség: <a href="https://youtu.be/PQyhReLNwig?si=EvHAcoZQpx87EC7b">2025. nov. 5. | The Document Rome Hoped You’d Never See: The Coming One World Religion | TTP 25</a></li>
+  <li><a href="https://youtu.be/BauiRkQ7zlc?si=6x7uXFKZd-KCllm3">2025. márc. 24. | The Coming Sunday Law | EYES ON THE TIMES | Marie Dias</a></li>
 </ul>
+</details>
+
+<details><summary>
 <b>Állam-egyház összefonódás az USA-ban</b><br>
+</summary>
 <ul>
-  <li><a href="https://github.com/peterpolgar/Vegidei-esemenyek/blob/main/matthew_schanche_church-state_union_article_2025_dec_30.md">The Image to the Beast: America's (Trump's) Faith Initiatives Provide More Evidence That The Church-State Union Is Happening Now</a></li>
-  <li><a href="https://www.justice.gov/opa/pr/religious-liberty-commission-holds-final-hearing-past-present-and-future-religious-liberty">"It is time to set the record straight: there is no such thing as ‘separation of church and state’ in the Constitution."</a></li>
-  <li><a href="https://www.patreon.com/posts/its-really-and-154340119?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share">It's Really Happening: Evangelical Pastor 'Uniting Church and State Will Solve Everything'</a></li>
-  <li><a href="https://adventmessenger.org/christ-is-king-turning-biblical-truth-into-a-political-message/">Christ is King: Turning Biblical Truth Into a Political Message</a></li>
-  <li><a href="https://adventmessenger.org/evangelical-pastors-from-across-the-nation-pray-for-trump-to-restore-america-as-one-nation-under-god/">Evangelical Pastors from Across the Nation Pray for Trump to Restore America as “One Nation Under God”</a></li>
-  <li><a href="https://adventmessenger.org/as-part-of-the-coming-renewal-christians-will-rededicate-america-as-one-nation-under-god/">As part of the Coming “Renewal,” Christians will Rededicate America as One Nation Under God</a></li>
-  <li><a href="https://youtu.be/UHGaCwaGBgM?si=2pFBNl0SWN6H4g4m">The Transition: Re-Christianizing America—From Vision to Policy | Eyes On The Times | Marie Dias</a></li>
-  <li><a href="https://youtu.be/BaoI5FPWO5o?si=czxBG5sVXkGtEBjh">The False Prophet Rising: Part 2 - Trump's America 2024 | Truth Matters</a></li>
+  <li><a href="https://www.patreon.com/MattSchanche/posts/catholic-bishops-173229070?utm_medium=clipboard_copy&amp;utm_source=copyLink&amp;utm_campaign=postshare_fan&amp;utm_content=web_share">2026. okt. 23. | Catholic Bishops and Archbishops Lay Hands On and Pray Over Trump in the Oval Office</a></li>
+  <li><a href="https://adventmessenger.org/u-s-secretary-of-agriculture-says-trumps-policies-are-biblical-and-uses-office-to-promote-faith/">2026. szep. 26. | U.S. Secretary of Agriculture Says Trump’s Policies are Biblical and Uses Office to Promote Faith</a></li>
+  <li><a href="https://youtu.be/Z2IJDIeLDl0?si=1Xr2HF74_4R-P3WV">2026. szep. 26. | U.S. Secretary of Agriculture Says Trump’s Policies are Biblical and Uses Office to Promote Faith | videó</a></li>
+  <li><a href="https://adventmessenger.org/today-us-lawmakers-embrace-the-popes-call-for-ai-laws-tomorrow-it-will-be-sunday-laws/">2026. szep. 14. | Today US Lawmakers Embrace the Pope’s Call for AI Laws—Tomorrow it will be Sunday Laws</a></li>
+  <li><a href="https://adventmessenger.org/republican-national-convention-calls-for-a-spiritual-revolution-as-religion-and-politics-move-closer-together/">2026. szep. 09. | Republican National Convention Calls for a “Spiritual Revolution” as Religion and Politics Move Closer Together</a></li>
+  <li><a href="https://adventmessenger.org/state-mandated-prayer-hb-623-is-now-in-effect-and-all-students-and-staff-in-idaho-must-observe-a-60-second-moment-of-silence-at-the-start-of-each-day/">2026. szep. 08. | State-Mandated Prayer (HB 623) is Now in Effect and All Students and Staff in Idaho Must Observe a 60-Second Moment of Silence at the Start of Each Day</a></li>
+  <li><a href="https://adventmessenger.org/the-alex-jones-show-catholics-and-protestants-must-unite-in-a-national-political-movement-to-save-america/">2026. szep. 02. | The Alex Jones Show: Catholics and Protestants Must Unite in a National Political Movement to Save America</a></li>
+  <li><a href="https://youtu.be/Urh-KrVMlM4?si=OK3mrBCZe7hmOorH">2026. aug. 19. | The Religious Liberty Report Is Out: Goodbye Religious Liberty, Hello Sunday Law | TTP 41</a></li>
+  <li><a href="https://adventmessenger.org/pope-leo-is-coming-to-america-but-says-his-papal-role-is-universal-not-limited-to-one-nation/">2026. júl. 31. | Pope Leo is Coming to America—but Says His Papal Role Is Universal, Not Limited to One Nation</a></li>
+  <li><a href="https://adventmessenger.org/the-vatican-reaffirms-the-popes-universal-and-moral-authority-over-all-nations/">2026. júl. 29. | The Vatican Reaffirms the Pope’s Universal and Moral Authority Over All Nations</a></li>
+  <li><a href="https://adventmessenger.org/new-york-magazine-reports-that-a-catholic-resurgence-is-taking-over-america/">2026. júl. 08. | New York Magazine Reports that a Catholic Resurgence is Taking Over America</a></li>
+  <li><a href="https://adventmessenger.org/protestant-america-awards-the-catholic-pope-a-liberty-medal-on-its-250th-anniversary/">2026. júl. 04. | Protestant America Awards the Catholic Pope a Liberty Medal on its 250th Anniversary</a></li>
+  <li><a href="https://adventmessenger.org/the-trump-administrations-push-for-christianity-in-political-life/">2026. júl. 03. | The Trump Administration’s Push for Christianity in Political Life</a></li>
+  <li><a href="https://adventmessenger.org/opposing-billboard-messages-on-americas-highways/">2026. jún. 30. | Opposing Billboard Messages on America’s Highways</a></li>
+  <li><a href="https://adventmessenger.org/trumps-final-religious-liberty-report-calls-for-bridging-church-and-state-and-cites-lincolns-appeal-for-sabbath-observance/">2026. jún. 26. | Trump’s Final Religious Liberty Report Calls for Bridging Church and State and Cites Lincoln’s Appeal for Sabbath Observance</a></li>
+  <li><a href="https://adventmessenger.org/pope-leo-calls-on-north-american-jesuits-to-bring-about-systemic-change-in-a-culture-that-has-removed-god-from-society/">2026. jún. 26. | Pope Leo Calls on North American Jesuits to Bring About “Systemic Change” in a Culture that has Removed God from Society</a></li>
+  <li><a href="https://adventmessenger.org/kevin-roberts-claims-the-bible-is-more-than-a-religious-text-but-also-a-guide-for-civic-and-political-life/">2026. jún. 14. | Kevin Roberts Claims the Bible is More than a Religious Text, but also a Guide for Civic and Political Life</a></li>
+  <li><a href="https://adventmessenger.org/the-catholic-consecration-of-america-elevated-rome-as-the-guiding-influence-for-all-nations/">2026. jún. 11. | The Catholic Consecration of America Elevated Rome as the Guiding Influence for All Nations</a></li>
+  <li><a href="https://adventmessenger.org/national-billboard-campaign-seeks-to-convert-america-to-christ-and-the-catholic-church/">2026. jún. 05. | National Billboard Campaign Seeks to Convert America to Christ and the Catholic Church</a></li>
+  <li><a href="https://youtu.be/X1bR18SPuEM?si=Ro_lW-qXXRkEa_VB">2026. máj. 27. | Rededicate 250: If You Still Don’t Believe the Image Forms in America, Watch This | TTP 36</a></li>
+  <li><a href="https://adventmessenger.org/catholic-bishop-says-his-role-for-the-trump-administration-is-to-formulate-public-policies/">2026. máj. 27. | Catholic Bishop Says His Role for the Trump Administration is to Formulate Public Policies</a></li>
+  <li><a href="https://adventmessenger.org/rome-calls-for-americas-catholic-consecration-and-full-unity-with-orthodox-churches/">2026. máj. 23. | Rome Calls for America’s Catholic Consecration and “Full Unity” with Orthodox Churches</a></li>
+  <li><a href="https://adventmessenger.org/the-push-to-advance-americas-religious-revival-through-federal-law-has-begun/">2026. máj. 20. | The Push to Advance America’s Religious Revival Through Federal Law Has Begun</a></li>
+  <li><a href="https://adventmessenger.org/rededicate-250-we-release-miracles-revival-fire-healing-power-deliverance-and-a-new-beginning-for-america/">2026. máj. 18. | Rededicate 250: “We Release Miracles, Revival, Fire, Healing, Power, Deliverance, and a New Beginning for America”</a></li>
+  <li><a href="https://adventmessenger.org/rededicate-2026-catholic-confession-urged-pope-and-president-are-declared-one-nation-under-god/">2026. máj. 17. | Rededicate 250: Catholic Confession Urged &amp; Pope and President are Declared “One Nation Under God”</a></li>
+  <li><a href="https://adventmessenger.org/christian-nationalism-proclaimed-at-trump-backed-rededicate-250/">2026. máj. 17. | Christian Nationalism Proclaimed at Trump-Backed Rededicate 250</a></li>
+  <li><a href="https://adventmessenger.org/the-heritage-foundation-president-kevin-roberts-publicly-declares-the-trump-administration-a-true-friend-of-the-vatican/">2026. máj. 14. | The Heritage Foundation President Kevin Roberts Publicly Declares the Trump Administration a “True Friend” of the Vatican</a></li>
+  <li><a href="https://adventmessenger.org/rome-invites-america-to-worship-on-sunday-may-17-to-celebrate-how-religion-and-america-can-come-together-in-a-beautiful-way/">2026. máj. 11. | Rome Invites America to Worship on Sunday May 17 to “Celebrate How Religion and America Can Come Together in a Beautiful Way”</a></li>
+  <li><a href="https://adventmessenger.org/marco-rubio-claims-that-america-stands-as-a-testament-to-the-enduring-influence-of-the-catholic-faith-and-is-rooted-in-the-philosophy-of-augustine-and-aquinas/">2026. máj. 11. | Marco Rubio Claims that America Stands as a Testament to the Enduring Influence of the Catholic Faith and is Rooted in the Philosophy of Augustine and Aquinas</a></li>
+  <li><a href="https://adventmessenger.org/the-u-s-government-will-partner-with-catholics-and-evangelicals-on-may-17-for-an-interfaith-sunday-sunrise-worship-service/">2026. máj. 11. | The U.S. Government Will Partner with Catholics and Evangelicals on May 17 for an Interfaith Sunday Sunrise Worship Service</a></li>
+  <li><a href="https://adventmessenger.org/the-u-s-and-the-vatican-reaffirm-their-shared-commitment-to-strengthen-relations-and-promote-peace/">2026. máj. 07. | The U.S. and the Vatican Reaffirm Their Shared Commitment to Strengthen Relations and Promote Peace</a></li>
+  <li><a href="https://adventmessenger.org/catholic-bishop-on-trumps-religious-liberty-panel-warns-declining-faith-and-the-rejection-of-the-ten-commandments-threaten-democracy/">2026. ápr. 15. | Catholic Bishop on Trump’s Religious Liberty Panel Warns Declining Faith and the Rejection of the Ten Commandments Threaten Democracy</a></li>
+  <li><a href="https://adventmessenger.org/romes-top-attorney-tells-the-dojs-religious-liberty-commission-that-religion-can-be-governments-greatest-partner-in-shaping-societys-moral-values/">2026. ápr. 15. | Rome’s Top Attorney Tells the DOJ’s Religious Liberty Commission that Religion Can Be Government’s “Greatest Partner” in Shaping Society’s Moral Values</a></li>
+  <li><a href="https://www.justice.gov/opa/pr/religious-liberty-commission-holds-final-hearing-past-present-and-future-religious-liberty">2026. ápr. 13. | "It is time to set the record straight: there is no such thing as ‘separation of church and state’ in the Constitution."</a></li>
+  <li><a href="https://adventmessenger.org/america-israel-attack-iran-and-some-u-s-evangelical-military-personnel-invoke-the-war-of-armageddon/">2026. márc. 30. | America &amp; Israel Attack Iran and Some U.S. Evangelical Military Personnel Invoke the War of Armageddon</a></li>
+  <li><a href="https://www.patreon.com/posts/its-really-and-154340119?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share">2026. márc. 30. | It's Really Happening: Evangelical Pastor 'Uniting Church and State Will Solve Everything'</a></li>
+  <li><a href="https://adventmessenger.org/christ-is-king-turning-biblical-truth-into-a-political-message/">2026. márc. 10. | Christ is King: Turning Biblical Truth Into a Political Message</a></li>
+  <li><a href="https://adventmessenger.org/evangelical-pastors-from-across-the-nation-pray-for-trump-to-restore-america-as-one-nation-under-god/">2026. márc. 05. | Evangelical Pastors from Across the Nation Pray for Trump to Restore America as “One Nation Under God”</a></li>
+  <li><a href="https://adventmessenger.org/as-part-of-the-coming-renewal-christians-will-rededicate-america-as-one-nation-under-god/">2026. febr. 05. | As part of the Coming “Renewal,” Christians will Rededicate America as One Nation Under God</a></li>
+  <li><a href="https://youtu.be/UHGaCwaGBgM?si=2pFBNl0SWN6H4g4m">2026. jan. 4. | The Transition: Re-Christianizing America—From Vision to Policy | Eyes On The Times | Marie Dias</a></li>
+  <li><a href="https://github.com/peterpolgar/Vegidei-esemenyek/blob/main/matthew_schanche_church-state_union_article_2025_dec_30.md">2025. dec. 30. | The Image to the Beast: America's (Trump's) Faith Initiatives Provide More Evidence That The Church-State Union Is Happening Now</a></li>
+  <li><a href="https://youtu.be/gj6E47Ft8j8?si=A2lEGZx3B6zXtdEZ">2025. júl. 22. | Bibliai próféciák beteljesedése az Amerikai Egyesült Államokban</a></li>
+  <li><a href="https://youtu.be/BaoI5FPWO5o?si=czxBG5sVXkGtEBjh">2024. jún. 11. | The False Prophet Rising: Part 2 - Trump's America 2024 | Truth Matters</a></li>
 </ul>
+</details>
+
+<details><summary>
 <b>Ökumenizmus</b><br>
+</summary>
 <ul>
-  <li><a href="https://adventmessenger.org/protestant-leaders-advocate-for-full-and-visible-unity-with-rome/">Protestant Leaders Advocate for Full and Visible Unity with Rome</a></li>
+  <li><a href="https://adventmessenger.org/630-million-strong-world-evangelical-alliance-embraces-romes-creation-sunday-to-protect-our-common-home/">2026. szep. 22. | 630-Million-Strong World Evangelical Alliance Embraces Rome’s “Creation Sunday” to Protect Our Common Home</a></li>
+  <li><a href="https://adventmessenger.org/pope-leo-pushes-the-churches-toward-one-faith-one-voice-and-one-ecumenical-body-under-rome/">2026. júl. 01. | Pope Leo Pushes the Churches Toward One Faith, One Voice, and One Ecumenical Body Under Rome</a></li>
+  <li><a href="https://adventmessenger.org/protestant-leaders-advocate-for-full-and-visible-unity-with-rome/">2026. márc. 06. | Protestant Leaders Advocate for Full and Visible Unity with Rome</a></li>
+</ul>
+</details>
+
+<details><summary>
+<b>Spiritizmus; előkészületek a nem-humán intelligenciák (azaz földönkívüli értelmes lények) létezésének nagy leleplezésére, ami majd elindítja a végső nagy hitetést és lehetővé teszi a végidei próféciák beteljesülését</b><br>
+</summary>
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=SzAZ8D3wCOs">2026. nov. 20. | Everything You Need to Know About the Governments UFO Problem</a></li>
+  <li><a href="https://youtu.be/KmMlqWGqVMU?si=q2W_HnzUzGm6bFfX">2026. okt. 18. | He Was a Green Beret in a Secret UFO Program. Now He&#x27;s Talking.</a></li>
+  <li><a href="https://youtu.be/EjVJFKq4I2I?si=rwfySGQ6lVLXVN84">2026. okt. 16. | CBS News: New book on alleged UAP government cover-up</a></li>
+  <li><a href="https://youtu.be/QpB0gbrF0Yk?si=ZMwEdKChnfjearXn">2026. okt. 13. | Fox News: WE ARE NOT ALONE? Ex-intelligence official says he&#x27;s CERTAIN alien life exists</a></li>
+  <li><a href="https://youtu.be/QpB0gbrF0Yk?si=R6YYpimsIVuSqVNI">2026. okt. 13. | WE ARE NOT ALONE? Ex-intelligence official says he&#x27;s CERTAIN alien life exists</a></li>
+  <li><a href="https://youtu.be/QpB0gbrF0Yk?si=gshL-RzsqlU2YmyB">2026. okt. 13. | WE ARE NOT ALONE? Ex-intelligence official says he&#x27;s CERTAIN alien life exists</a></li>
+  <li><a href="https://youtu.be/DmXga5Q67d4?si=E7nnMRXLWv7J05aD">2026. szep. 30. | Why They Want You to Stop Fearing Aliens</a></li>
+  <li><a href="https://youtu.be/dYPXINFcvmI?si=9AXIHQmco-tb2zsf&amp;t=1371">2026. szept. 30. | Joe Rogan Experience #2560 - David Grusch</a></li>
+  <li><a href="https://youtu.be/JUXt3ndkK9s?si=br-BQmlLcTL_9Lta">2026. szep. 27. | Why They Built a Decades Long Plan to Change Your Beliefs</a></li>
+  <li><a href="https://www.facebook.com/photo/?fbid=1634454531623502&amp;set=a.718344443234520">2026. szep. 21. | Almost exactly 50 years after one of the most famous UFO encounters in history, something strange has reportedly appeared over Tehran, Iran.</a></li>
+  <li><a href="https://nypost.com/2026/09/19/us-news/ufo-whistleblowers-want-ok-from-trump-to-reveal-secrets-to-public">2026. szep. 19. | ‘We are not alone:’ Coalition of UFO whistleblowers call on Trump to let them publicly reveal secrets</a></li>
+  <li><a href="https://youtube.com/shorts/c1hyzQlD5vw?si=921RRQt9mQwQQ5pe">2026. aug. 28. | “We have high resolution footage of UFOs” -Whistleblower Dylan Borland</a></li>
+  <li><a href="https://www.youtube.com/live/0TGzGTqz5So?si=SqTSCoEIvToQXRUi">2026. júl. 17. | Trump to Consult Religious Leaders and Pope to Aid UFO Disclosure</a></li>
+  <li><a href="https://youtu.be/00jdKDFDgqw?si=2BwqPeTX4sVoUJzU">2026. jún. 10. | UFO Whistleblower Reveals Multiple Alien Species Congress Doesn&#x27;t Talk About</a></li>
+  <li><a href="https://youtu.be/00jdKDFDgqw?si=_8-_YhSqduEpWSdQ">2026. jún. 10. | UFO Whistleblower Reveals Multiple Alien Species Congress Doesn&#x27;t Talk About</a></li>
+  <li><a href="https://youtu.be/1Kv2y1n3PO0?si=Gl30nYY421UPx2ny">2026. ápr. 27. | UFO Entities Warned U.S. Officials Their War on God Has Started</a></li>
+  <li><a href="https://youtu.be/d9tdJ2SkBKQ?si=FPYkGLlJAYIzuGer">2026. ápr. 13. | I Spent 48 Hours With Bob Lazar (And I&#x27;m In SHOCK...)</a></li>
+  <li><a href="https://www.youtube.com/live/LoVM_jexTUM?si=Rr-CSP33PdIdmbbE">2026. márc. 2. | Israel, Iran, UFOs, and the 2027 Prophecy Connection</a></li>
+  <li><a href="https://youtu.be/Ird-BKuPRlw?si=RnohKj4HCUIiiDYA">2011. szept. 24. | Roger Morneau A Trip Into The Supernatural (full testimony)</a></li>
+</ul>
+2027-re vonatkozó előrejelzések:
+<ul>
+  <li><a href="https://www.youtube.com/live/AbYRnY4y_BU?si=Ixl9W1fzcE7kYuPg">2026. nov. 15. | What&#x27;s REALLY Going to Happen in 2027?!</a></li>
+  <li><a href="https://www.youtube.com/watch?v=6qIvQR7QKuI">2026. okt. 15. | UFO Whistleblowers Say Scientists Are Tracking Incoming Intelligent Object</a></li>
+  <li><a href="https://youtu.be/xf3MhBlLAgQ?si=6JAzdcod3vl1Ueii">2026. okt. 3. | Why Does Everyone Keep Predicting UFO Contact in 2027?</a></li>
+  <li><a href="https://www.youtube.com/live/LoVM_jexTUM?si=Rr-CSP33PdIdmbbE">2026. márc. 2. | Israel, Iran, UFOs, and the 2027 Prophecy Connection</a></li>
+  <li><a href="https://youtu.be/9Zk16F9KXQI?si=nZRm0FlPxbaqy1dh">2025. okt. 23. | Jeremy Corbell Comes Clean About 3i/ATLAS</a></li>
+  <li><a href="https://www.youtube.com/watch?v=Ody82xEgNV8">2024. szept. 25. | JWST, &quot;The Object,&quot; and Coming &quot;Event&quot; in 2027</a></li>
 </ul>
 </details>
 
@@ -610,6 +716,7 @@ A vasárnaptörvény globális bevezetése (amikor egyetemessé válik a világb
 <details><summary>
 A vasárnaptörvény nem csupán arról szól, hogy vasárnap nem szabad dolgozni, hanem az rákényszeríti az embereket a vasárnap "szent napként való megünneplés"ére.
 </summary>
+A vasárnapünneplés jelenleg nem próbatétel. <b>Eljön az idő, amikor nemcsak tiltani fogják a vasárnapi munkát, de megpróbálják arra kényszeríteni az embereket, hogy dolgozzanak szombaton, és támogassák, vállalják a vasárnapünneplést, vagy elveszítik szabadságukat és életüket.</b> De ennek az ideje még nem jött el, mert sokkal teljesebb mértékben kell az emberek elé terjeszteni bizonyságul az isteni törvényt… {Mar 177.3}<br>
 "Nagy válság elé néz Isten népe. Nagyon közel az idő, amikor nemzetünk megkísérli <b>mindenkire rákényszeríteni a hét első napjának szent napként való megünneplését</b>. Nem fognak habozni, hogy az embereket saját lelkiismeretükkel szemben <b>kényszerítsék a nemzet által szombatnak kinevezett nap megünneplésére</b> (RHExtra, 1888. december 11.)." {LDE 144.2}
 </details>
 
@@ -824,7 +931,7 @@ Ha vállalkozásod eddig vasárnap is üzemelt, és arra kényszerítenek, hogy 
 
 ### Mi az?
 
-**„Ismerjük hát el, törekedjünk megismerni az Urat. Az Ő kijövetele bizonyos, mint a hajnal, és eljő hozzánk, mint eső, mint késői eső, amely megáztatja a földet.” (Hós. 6:3) „Ti is, Sionnak fiai! Örvendezzetek és vigadjatok az Úrban, a ti Istenetekben; mert megadja néktek az esőt igazság szerint, és korai és kései esőt hullat néktek.” (Jóel 2:23) „Az utolsó napokban, ezt mondja az Isten, kitöltök az én Lelkemből minden testre.” „És lészen, hogy mindaz, aki az Úrnak nevét segítségül hívja, megtartatik.” (Acs. 2:17, 21)**
+**„Ismerjük hát el, törekedjünk megismerni az Urat. Az Ő kijövetele bizonyos, mint a hajnal, és eljő hozzánk, mint eső, mint késői eső, amely megáztatja a földet.” (Hós. 6:3) „Ti is, Sionnak fiai! Örvendezzetek és vigadjatok az Úrban, a ti Istenetekben; mert megadja néktek az esőt igazság szerint, és korai és kései esőt hullat néktek.” (Jóel 2:23) „Az utolsó napokban, ezt mondja az Isten, kitöltök az én Lelkemből minden testre.” „És lészen, hogy mindaz, aki az Úrnak nevét segítségül hívja, megtartatik.” (Acs. 2:17, 21) „Legyetek azért, atyámfiai, béketűrők az Úrnak eljöveteléig. Íme a szántóvető várja a földnek drága gyümölcsét, béketűréssel várja, míg reggeli és estveli esőt kap.” (Jak 5:7)**
 
 <details><summary>
 "Az Úr a természet működésével ábrázolja a Szentlélek munkáját".
