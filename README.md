@@ -130,8 +130,8 @@ Bizonyíték
 <details><summary>
 Tudjuk azt, hogy az utolsó bibliai idői prófécia 1844-ben teljesedett be, ezért 1844-től fogva végidőben élünk.
 </summary>
-"És az angyal, akit láték állani a tengeren és a földön, felemelé kezét az égre, és megesküvék arra, aki örökkön-örökké él… hogy idő többé nem lészen. (Jel 10:5–6) {CTr 344.1}"<br>
-"Ez az idő, amelyet az Angyal ünnepélyes esküvel kijelent, nem e világ történelmének vége, sem a kegyelemidő vége, hanem a prófétai időé, amely Urunk adventjét előzi meg. Vagyis a nép nem kap újabb üzenetet meghatározott időről. Ezen 1842-től 1844-ig terjedő időszak után a prófétai idő nem követhető meghatározottan. A leghosszabb számítás 1844 őszéig ér. {CTr 344.5}"
+"És az angyal, akit láték állani a tengeren és a földön, felemelé kezét az égre, és megesküvék arra, aki örökkön-örökké él… hogy idő többé nem lészen. (Jel 10:5–6)" {CTr 344.1}<br>
+"Ez az idő, amelyet az Angyal ünnepélyes esküvel kijelent, nem e világ történelmének vége, sem a kegyelemidő vége, hanem a prófétai időé, amely Urunk adventjét előzi meg. Vagyis a nép nem kap újabb üzenetet meghatározott időről. Ezen 1842-től 1844-ig terjedő időszak után a prófétai idő nem követhető meghatározottan. A leghosszabb számítás 1844 őszéig ér." {CTr 344.5}
 </details>
 
 Jelenleg valahol 1844 és a vasárnaptörvény bevezetése között vagyunk.
@@ -716,7 +716,7 @@ A vasárnaptörvény globális bevezetése (amikor egyetemessé válik a világb
 <details><summary>
 A vasárnaptörvény nem csupán arról szól, hogy vasárnap nem szabad dolgozni, hanem az rákényszeríti az embereket a vasárnap "szent napként való megünneplés"ére.
 </summary>
-A vasárnapünneplés jelenleg nem próbatétel. <b>Eljön az idő, amikor nemcsak tiltani fogják a vasárnapi munkát, de megpróbálják arra kényszeríteni az embereket, hogy dolgozzanak szombaton, és támogassák, vállalják a vasárnapünneplést, vagy elveszítik szabadságukat és életüket.</b> De ennek az ideje még nem jött el, mert sokkal teljesebb mértékben kell az emberek elé terjeszteni bizonyságul az isteni törvényt… {Mar 177.3}<br>
+"A vasárnapünneplés jelenleg nem próbatétel. <b>Eljön az idő, amikor nemcsak tiltani fogják a vasárnapi munkát, de megpróbálják arra kényszeríteni az embereket, hogy dolgozzanak szombaton, és támogassák, vállalják a vasárnapünneplést, vagy elveszítik szabadságukat és életüket.</b> De ennek az ideje még nem jött el, mert sokkal teljesebb mértékben kell az emberek elé terjeszteni bizonyságul az isteni törvényt…" {Mar 177.3}<br>
 "Nagy válság elé néz Isten népe. Nagyon közel az idő, amikor nemzetünk megkísérli <b>mindenkire rákényszeríteni a hét első napjának szent napként való megünneplését</b>. Nem fognak habozni, hogy az embereket saját lelkiismeretükkel szemben <b>kényszerítsék a nemzet által szombatnak kinevezett nap megünneplésére</b> (RHExtra, 1888. december 11.)." {LDE 144.2}
 </details>
 
