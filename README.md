@@ -4,7 +4,7 @@ __A Biblia és Ellen White írásai alapján. Az aktuális események részletes
 
 [GitHub](https://github.com/peterpolgar/Vegidei-esemenyek) bigdatahpc7@gmail.com
 
-(Ahol ▶ jelet lát, az azt jelenti, hogy amely bekezdés előtt szerepel ez a jel, ott a bekezdés állításának alátámasztásához van bizonyíték és/vagy kapcsolódó idézet, ami a nyílra vagy a bekezdésre kattintással a bekezdés alatt lenyílva megjelenik, ismételt kattintással eltűnik. Ugyanezt fejezet és alfejezet címek esetén technikailag csak úgy lehetett megoldani, hogy az adott cím állításához tartozó bizonyíték a cím alatt egy ▶ jellel ellátott "Bizonyíték" nevű bekezdésre kattintva tekinthető meg.)
+(Ahol ▶ jelet lát, az azt jelenti, hogy amely bekezdés előtt szerepel ez a jel, ott a bekezdés állításának alátámasztásához van bizonyíték és/vagy kapcsolódó idézet, ami a jelre vagy a bekezdésre kattintással a bekezdés alatt lenyílva megjelenik, ismételt kattintással eltűnik. Ugyanezt fejezet és alfejezet címek esetén technikailag csak úgy lehetett megoldani, hogy az adott cím állításához tartozó bizonyíték a cím alatt egy ▶ jellel ellátott "Bizonyíték" nevű bekezdésre kattintva tekinthető meg.)
 
 ## Tartalomjegyzék
 
@@ -50,7 +50,7 @@ __A Biblia és Ellen White írásai alapján. Az aktuális események részletes
 - [Háború és gonoszság Jézus eljövetele előtt](#háború-és-gonoszság-jézus-eljövetele-előtt)
 - [Meddig fékezi a gonoszságot Isten?](#meddig-fékezi-a-gonoszságot-isten)
 - [Lesz egy rövid, nyomorúságos időszak a kegyelemidő lezárulása előtt](#lesz-egy-rövid-nyomorúságos-időszak-a-kegyelemidő-lezárulása-előtt)
-- [Mikor fogja Sátán megszemélyesíteni Jézust?](#mikor-fogja-sátán-megszemélyesíteni-Jézust)
+- [Sátán megszemélyesíti Jézust](#sátán-megszemélyesíti-Jézust)
 - [Kegyelemidő lezárása](#kegyelemidő-lezárása)
   - [Mikor fog bekövetkezni? Mire kell várni?](#mikor-fog-bekövetkezni-mire-kell-várni)
   - [Nem fogjuk tudni, mikor következik be, nem lesz fizikai jele](#nem-fogjuk-tudni-mikor-következik-be-nem-lesz-fizikai-jele)
@@ -144,9 +144,7 @@ Mi adventisták a nevünk alapján advent várók vagyunk. Tudjuk, hogy előbb-u
 
 ### A világ helyzete
 
-A természetfeletti lények létezése még nem nyilvános, ezért a világon még - főleg Európában - az ateizmus / szekularizmus az uralkodó nézet, ezért (is) tudnak még úgy érvelni az ateisták, hogy nem látnak bizonyítékokat Isten vagy az angyalok létezésére. Az európai vezetés szinte teljesen szekuláris alapokon nyugszik, még a látszólag keresztény vezetésű országoknál is. Viszont az Amerikai Egyesült Államokban (AEÁ-ban) a keresztény vallás felemelését célzó, az állam-egyház egyesülést szorgalmazó, vasárnaptörvényt pedzegető párt jutott hatalomra, többségben vannak a legfelsőbb bíróságban, a szenátusban és a képviselőházban, de nem túlnyomó többségben.
-
-Továbbá, figyelve az amerikai történéseket, egyre inkább úgy tűnik, hogy a végidei események elkezdődtek. Az előbbi kijelentés alátámasztásához cikkek és videók lettek összeszedve az alábbi témakörökre bontva (kattints az adott témakörre a kibontáshoz, azaz a linkek megtekintéséhez):
+Figyelve az Amerikai Egyesült Államokbeli történéseket 2025. jan. 1-je óta úgy tűnik, hogy a végidei események előkészületei elkezdődtek, ezt bizonyítják az alábbi cikkek és videók témakörökre bontva: (kattints az adott témakörre a kibontáshoz, azaz a kapcsolódó linkek megtekintéséhez):
 
 <details><summary>
 <b>Keresztény megújulás Amerikában</b><br>
@@ -259,7 +257,7 @@ Továbbá, figyelve az amerikai történéseket, egyre inkább úgy tűnik, hogy
 </details>
 
 <details><summary>
-<b>Spiritizmus; előkészületek a nem-humán intelligenciák (azaz földönkívüli értelmes lények) létezésének nagy leleplezésére, ami majd elindítja a végső nagy hitetést és lehetővé teszi a végidei próféciák beteljesülését</b><br>
+<b>Spiritizmus; előkészületek a nem-humán intelligens lények (azaz földönkívüli értelmes lények) létezésének nagy leleplezésére, ami majd elindítja a végső nagy hitetést és lehetővé teszi a végidei próféciák beteljesülését</b><br>
 </summary>
 <ul>
   <li><a href="https://www.youtube.com/watch?v=SzAZ8D3wCOs">2026. nov. 20. | Everything You Need to Know About the Governments UFO Problem</a></li>
@@ -292,6 +290,8 @@ Továbbá, figyelve az amerikai történéseket, egyre inkább úgy tűnik, hogy
   <li><a href="https://www.youtube.com/watch?v=Ody82xEgNV8">2024. szept. 25. | JWST, &quot;The Object,&quot; and Coming &quot;Event&quot; in 2027</a></li>
 </ul>
 </details>
+
+Az, hogy vajon az előkészületek ténylegesen a végidei eseményekbe vezetnek, ez azon múlik, hogy hamarosan, legfeljebb pár éven belül bekövetkezik-e a nem-humán intelligens lények létezésének nyilvános leleplezése (ami sokkolni fogja az ateistákat), az előbbi linkek alapján erre minden esély megvan. (Nem az a kérdés, hogy ez a nyilvános leleplezés meg fog-e történni, mert meg fog történni, hanem hogy mikor fog megtörténni.)
 
 ### Az adventista egyház helyzete
 
@@ -1220,28 +1220,30 @@ Tehát ebben a kegyelemidő lezárulása előtti rövid nyomorúságos időben "
 
 "„**Nagy szorongattatás**, sírás és imádkozás között **láttam** Isten népének tagjait, amint Isten ígéreteire hivatkoztak, miközben **a gonoszok körülöttük tolongtak, zaklatva őket**. **Azzal fenyegették az isteni igazsághoz ragaszkodókat, hogy elpusztítják mindnyájukat.** Kinevették gyengeségüket, csúfolódtak kicsiny számukon, és mély sebeket ejtő szavakkal gúnyolódtak rajtuk. Azzal **vádolták őket**, hogy az egész világtól független álláspontot foglalnak el. Elvágták forrásaikat, hogy **sem nem vehettek, sem nem adhattak**, majd rámutattak nyomorult szegénységükre, kilátástalan állapotukra. A gonoszok nem voltak képesek belátni, hogyan élhet Isten népe a világtól függetlenül – el kell ismerniük a világ szokásait, eljárásait és törvényeit, vagy menjenek ki a világból. Isten népének vádolói kijelentették: lehetetlen, hogy ez lenne az egyetlen nép a világon, amelyet az Úr pártfogol, mert a látszat igencsak ellene szól. **A gonoszok azt állították magukról, hogy náluk van az igazság, csodák történtek közöttük és mennyei angyalok beszéltek velük, nagy hatalom, jelek és csodák nyilatkoztak meg, és ez az evilági millennium, melyet olyan régen vártak. Az egész világ megtért, összhangba került a vasárnaptörvénnyel, és ez a szánalmas kis nép dacol a világ törvényeivel**, azt állítva, hogy csak nekik van igazuk a Földön.” (6. levél, 1884)" {Mar 209.3}
 
-## Mikor fogja Sátán megszemélyesíteni Jézust?
+## Sátán megszemélyesíti Jézust
 
 <details><summary>
-EW szerint <b>ez a megszemélyesítés lesz</b> "<b>a dráma utolsó nagy felvonása</b>", "a csalás nagy drámájának tetőfoka", amit az "utolsó napok"ra tesz, ez lesz <b>Sátán</b> "<b>utolsó, kétségbeesett erőfeszítés"e</b>, "utolsó stratégiája".
+EW szerint <b>ez a megszemélyesítés lesz</b> "<b>a dráma utolsó nagy felvonása</b>", "a csalás nagy drámájának tetőfoka", amit az "utolsó napok"ra tesz, ez lesz <b>Sátán</b> "<b>utolsó, kétségbeesett erőfeszítése"</b>, "utolsó stratégiája", "hogy a hűségeseket csalás által legyőzze".
 </summary>
 "Alulról jövő erő munkálkodik azon, hogy létrehozza <b>a dráma utolsó nagy felvonását</b>: Sátán Megváltóként való eljövetelét. ..." {LDE 162.4}<br>
 "... <b>Az utolsó napokban</b> úgy jelenik meg, hogy az emberek a másodszor is a földünkre eljövő Krisztusnak hiszik. Csakugyan átváltoztatja magát a világosság angyalává. Minden részletben utánozza Jézus megjelenését, ez mégis csak azokat tévesztheti meg, akik a fáraóhoz hasonlóan ellenállnak az igazságnak (5T, 1889, 698. o.)." {LDE 163.1}<br>
 "Sátán látja, hogy ügye vesztésre áll. Nem tud az egész világon végigszáguldani. <b>Még egy utolsó, kétségbeesett erőfeszítést tesz</b>, hogy a hűségeseket csalás által legyőzze. Ezt az Üdvözítő megszemélyesítése által vinné véghez. ..." {LDE 164.1}<br>
-"Sátán <b>végső erőfeszítései</b>vel igyekszik megtéveszteni az embereket. Hallja a meg nem szűnő kiáltást, hogy jöjjön el Jézus Krisztus és szabadítsa meg őket. <b>Utolsó stratégiája</b> értelmében megszemélyesíti a várva várt Üdvözítőt, és elhiteti velük, hogy megérkezett imáikra a válasz (Ms, 1884, 16. o.)." {LDE 165.1}<br>
-"... Az ördögi lelkek bejárják az egész világot. Elmennek a föld királyaihoz, hogy rávegyék őket a csalásra, és arra, hogy Sátánnak segítsenek a menny ellen vívott <b>utolsó</b> csatájában. ..." {GC 624.1}<br>
+"Még egy erőfeszítés, és aztán Sátán <b>utolsó tervét</b> veti be. Hallja a szüntelen kiáltást, hogy Krisztus jöjjön el, hogy Krisztus szabadítsa meg őket. Ez az <b>utolsó stratégia</b> az, hogy Krisztust személyesíti meg, és elhiteti velük, hogy imáik meghallgatásra találtak. De ez az utolsó, záró munkának felel meg, a pusztító utálatosságnak, amely a szent helyen áll." {4LtMs, Ms 16, 1884, par. 11}<br>
 "<b>A csalás nagy drámájának tetőfokán</b> Sátán meg fogja személyesíteni Krisztust. ..." {GC 624.2}
 </details>
 
 <details><summary>
-Azt is ki lehet következtetni EW írásaiból (lásd e bekezdéshez tartozó idézeteket, lenyitva), hogy ez a megszemélyesítés a vasárnaptörvény bevezetése után következik be, amikor már megalakult a fenevad képe. Ez azt is jelenti, hogy nem ez a megszemélyesítés fogja elindítani a spiritizmus mozgalmának nagy hitetését, hanem ez már jóval az indulás után lesz.
+Azt is ki lehet következtetni EW írásaiból (lásd e bekezdéshez tartozó idézeteket, lenyitva), hogy ez a megszemélyesítés a vasárnaptörvény bevezetése után következik be, amikor már megalakult a fenevad képe, és már vannak, akik felvették a fenevad bélyegét. Ez azt is jelenti, hogy nem ez a megszemélyesítés fogja elindítani a spiritizmus mozgalmának nagy hitetését, hanem ez már jóval az indulás után lesz.
 </summary>
+"<b>Ez a hamis krisztus a fenevad és képének imádóira mondja ki az áldást, [azokra], akik felvették a fenevad bélyegét és a fenevad képének bélyegét.</b>" {4LtMs, Ms 16, 1884, par. 3}<br>
 "<b>A hamis Krisztus a fenevadra és a fenevad képének imádóira mond áldást, pontosan azokra, akikre a Biblia tanúsága szerint Isten ki fogja tölteni elegyítetlen haragját.</b>" {GC 625.1}<br>
-"Róma azt hangoztatja, hogy a „protestánsok a vasárnap megtartásával akaratlanul is meghódolnak a (katolikus) egyház tekintélye előtt”." Amikor a protestáns egyházak erőltetik a vasárnap megtartását, tulajdonképpen a pápaság – a fenevad – imádását erőltetik. Akik tudják, mit kíván Isten a negyedik parancsolatban, és mégis úgy döntenek, hogy az igazi szombat helyett a hamis szombatot ünneplik, azok e döntésükkel annak a hatalomnak hódolnak, amely e rendelkezés egyedüli megparancsolója. De maguk az egyházak formálják meg a fenevad képét azzal, hogy világi hatalom által kényszerítenek ki egy vallási kötelességet. <b>Amikor tehát az Egyesült Államokban kötelező lesz a vasárnap megtartása, tulajdonképpen a fenevadnak és képének az imádása lesz kötelező.</b>" {GC 448.3}
+"Róma azt hangoztatja, hogy a „protestánsok a vasárnap megtartásával akaratlanul is meghódolnak a (katolikus) egyház tekintélye előtt”." Amikor a protestáns egyházak erőltetik a vasárnap megtartását, tulajdonképpen a pápaság – a fenevad – imádását erőltetik. Akik tudják, mit kíván Isten a negyedik parancsolatban, és mégis úgy döntenek, hogy az igazi szombat helyett a hamis szombatot ünneplik, azok e döntésükkel annak a hatalomnak hódolnak, amely e rendelkezés egyedüli megparancsolója. De maguk az egyházak formálják meg a fenevad képét azzal, hogy világi hatalom által kényszerítenek ki egy vallási kötelességet. <b>Amikor tehát az Egyesült Államokban kötelező lesz a vasárnap megtartása, tulajdonképpen a fenevadnak és képének az imádása lesz kötelező.</b>" {GC 448.3}<br>
+"... Sátán haragja egyre nő. Csaló és pusztító munkája a nyomorúság idején fog tetőzni." {GC 623.3}
 </details>
 
-"<b>Sátán végső erőfeszítéseivel igyekszik megtéveszteni az embereket. Hallja a meg nem szűnő kiáltást, hogy jöjjön el Jézus Krisztus és szabadítsa meg őket. Utolsó stratégiája értelmében megszemélyesíti a várva várt Üdvözítőt, és elhiteti velük, hogy megérkezett imáikra a válasz</b> (Ms, 1884, 16. o.)." {LDE 165.1}
-EW azt írja, hogy Sátán "Csaló és pusztító munkája a nyomorúság idején fog tetőzni." {GC 623.3}. Így valószínűleg az emberek a nyomorúságból való szabadítást kívánják majd.
+"... Szoros összhangba kerültek Jézus Krisztussal, és megtörhetetlen elhatározásuk volt. Nem gyalázzák meg Istent; nem veszik fel a fenevad vagy képének bélyegét; győzni fognak mint Isten szolgái és fiai, hogy mindent örököljenek." {4LtMs, Ms 16, 1884, par. 8}<br>
+"Ahogyan az elveszett gyermek sír és hazavágyik, úgy vágyott **a maradék** látni azt, akit lelke szeret, Szabadítóját, akiben örök életének reménysége összpontosult. Zarándokként és jövevényként munkák, bánatok és küzdelmek közepette **a hit szemét az ég felé fordítják, felkiáltva: „Jöjj, Uram Jézus, és jöjj hamar!”**..." {4LtMs, Ms 16, 1884, par. 9}<br>
+"**Még egy erőfeszítés, és aztán Sátán utolsó tervét veti be. Hallja a szüntelen kiáltást, hogy Krisztus jöjjön el, hogy Krisztus szabadítsa meg őket. Ez az utolsó stratégia az, hogy Krisztust személyesíti meg, és elhiteti velük, hogy imáik meghallgatásra találtak. De ez az utolsó, záró munkának felel meg, a pusztító utálatosságnak, amely a szent helyen áll.**" {4LtMs, Ms 16, 1884, par. 11}
 
 <details><summary>
 <b>Mikor Sátán megszemélyesíti Krisztust, "azt állítja, hogy a szombatot áttette vasárnapra".</b>
@@ -1250,7 +1252,9 @@ EW azt írja, hogy Sátán "Csaló és pusztító munkája a nyomorúság idejé
 "Isten népét azonban nem lehet megtéveszteni. E tanítások ellentmondanak a Szentírásnak..." {GC 625.1}
 </details>
 
-**Kérdés, hogy ez az esemény a kegyelemidő lezárása előtt vagy után következik-e be**. Nem lesz nyilvánvaló jele a kegyelemidő lezárása pillanatának, Sátán se tudja majd pontosan, hogy mikor zárult le a kegyelemidő, viszont a hétcsapás minden bizonnyal nagyon kevés idővel a kegyelemidő lezárulása után fog bekövetkezni, és a csapások már nyilvánvalók lesznek. Hitetés szempontjából nem lenne értelme a hétcsapás megkezdődése utánra tenni ezt a megszemélyesítést, hiszen utána már eldőlt minden ember sorsa, azaz nincs értelme már további hitetésnek. Ha viszont a hétcsapás megkezdődése után lenne ez az esemény, akkor annak valószínűleg az lenne az értelme, hogy Isten népe ellen hergelje a tömegeket, és hogy elősegítse annak a rendeletnek a kiadását, amellyel majd halálra ítélik Isten népét. EW a Nagy küzdelem című könyvben a Jákób nyomorúsága időszakról ír a megszemélyesítéssel foglalkozó bekezdések előtt, és a Jákób nyomorúsága időszak a kegyelemidő lezárása után következik, ki tudja milyen logika mentén írta EW azt a fejezetet, hogy időrendben vagy sem, ezt én nem tudom. Ugyanakkor ugyanennek a Nagy küzdelem fejezetnek a {GC 625.1} jelű bekezdésében ezt írja EW: "A hamis Krisztus a fenevadra és a fenevad képének imádóira mond áldást, pontosan azokra, akikre a Biblia tanúsága szerint Isten ki fogja tölteni elegyítetlen haragját." Ebből úgy tűnik, hogy a csapások jővőidőben vannak az áldásmondáshoz és így a megszemélyesítéshez képest, de nem egyértelmű, hogy a jövő időt relatív (a megszemélyesítéshez képest) vagy abszolút (EW írásának pillanatához képest) módon kell érteni.
+**Kérdés, hogy ez az esemény a kegyelemidő lezárása előtt vagy után következik-e be**. EW a Nagy küzdelem című könyvében a Jákób nyomorúsága időszakról ír a megszemélyesítéssel foglalkozó bekezdések előtt, és a Jákób nyomorúsága időszak a kegyelemidő lezárása után következik, ki tudja milyen logika mentén írta EW azt a fejezetet, hogy időrendben vagy sem, ezt én nem tudom. Ugyanakkor ugyanennek a Nagy küzdelem fejezetnek a {GC 625.1} jelű bekezdésében ezt írja EW: "A hamis Krisztus a fenevadra és a fenevad képének imádóira mond áldást, pontosan azokra, akikre a Biblia tanúsága szerint Isten ki fogja tölteni elegyítetlen haragját." Ebből úgy tűnik, hogy a csapások jővőidőben vannak az áldásmondáshoz és így a megszemélyesítéshez képest, de nem egyértelmű, hogy a jövő időt relatív (a megszemélyesítéshez képest) vagy abszolút (EW írásának pillanatához képest) módon kell érteni.
+
+További információkért érdemes elolvasni EW-nak az [1884-es 16. számú kéziratát](https://white-konyvtar.hu/hu/chapter/14054.4539001/egwk/2026).
 
 ## Kegyelemidő lezárása
 
