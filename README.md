@@ -67,7 +67,7 @@ __A Biblia és Ellen White írásai alapján. Az aktuális események részletes
   - [A kegyelemidő lezárásáig kell felkészülni, mert Jézus eljövetelekor nem fog megváltozni a jellem](#a-kegyelemidő-lezárásáig-kell-felkészülni-mert-jézus-eljövetelekor-nem-fog-megváltozni-a-jellem)
 - [A kegyelemidő lezárta és a hét csapás elkezdődése közötti időszak minden bizonnyal nagyon rövid lesz](#a-kegyelemidő-lezárta-és-a-hét-csapás-elkezdődése-közötti-időszak-minden-bizonnyal-nagyon-rövid-lesz)
 - [Az utolsó hét csapás és Jákób háborúsága ideje](#az-utolsó-hét-csapás-és-jákób-háborúsága-ideje)
-  - [Bevezetés](#bevezetés)
+  - [Bevezető rész](#bevezető-rész)
   - [A Jákób háborúsága ideje](#a-jákób-háborúsága-ideje)
   - [A hét utolsó csapás](#a-hét-utolsó-csapás)
 - [Jézus második eljövetele](#jézus-második-eljövetele)
@@ -1427,7 +1427,7 @@ Bizonyíték
 
 ## Az utolsó hét csapás és Jákób háborúsága ideje
 
-### Bevezetés
+### Bevezető rész
 
 <details><summary>
 A kegyelemidő lezárása után kezdődő nyomorúság ideje előtt érdemes eladni a házunkat és földünket amíg lehetőség van adni és venni, hogy hasznosuljon az Úr művére, és majd kérjük Isten útmutatását, hogy ezeket a javakat mikor és mennyiért adjuk el.
@@ -1477,9 +1477,6 @@ A Jákób háborúsága idején Isten népe nem az üldözéstől fél, hanem at
 
 A megpróbáltatás súlyos lesz, de céllal történik meg:<br>
 "Jákób története is bizonyságot tesz arról, hogy Isten nem veti el a Sátán által megkísértett, rászedett, bűnre csábított, de hozzá őszinte bűnbánattal visszatérő embert. Sátán el akarja pusztítani, de Isten elküldi angyalait, hogy a veszély idején vigasztalják és oltalmazzák. Sátán támadása ádáz és elszánt. Csalásai félelmesek. De az Úr szemmel tartja népét, és meghallja kiáltásukat. Szenvedésük mérhetetlen. A kemence lángjaiban már-már elhamvadnak. De az Ötvös kihozza őket onnan, mint tűzben megpróbált aranyat. Isten éppúgy szereti őket a súlyos próba idején, mint amikor a legfényesebben ragyogott felettük a nap. De a tüzes kemence szükségszerű, mert ott válik le róluk a földiesség, és Krisztus képmását csak így tükrözhetik tökéletesen vissza." {GC 621.1}
-
-Milyen lelkülettel lehet megállni a Jákób nyomorúsága idején?:<br>
-"Addig kell krisztusi tökéletességre igyekeznünk, amíg nagy Főpapunk engesztelést végez értünk. Megváltónk még gondolatban sem engedett a kísértés hatalmának. Sátán az emberi szívben talál olyan sarkot, ahol meg tudja vetni a lábát – dédelgetett, bűnös vágyat, amellyel kísértéseit érvényre juttathatja. De Krisztus elmondhatta önmagáról: „Jön a világ fejedelme: és énbennem nincsen semmije” (Jn. 14:30). Sátán nem talált semmi olyat Isten Fiában, ami által legyőzhette volna. Jézus megtartotta Atyja parancsolatait, és nem volt benne semmi bűn, amit Sátán ki tudott volna aknázni. Csak ilyen lelkülettel lehet megállni a nyomorúság idején." {GC 623.1}
 
 Isten népe a Jákób háborúsága idején ezt fogja megélni:<br>
 "Isten népe sem menekül meg a szenvedéstől. Üldözni és nyomorgatni fogják őket, nélkülözni és éhezni fognak, de nem pusztulnak el. Az az Isten, aki Illésről gondot viselt, egyetlen önfeláldozó gyermekét sem hagyja magára. Aki számon tartja fejük hajszálait, gondja lesz rájuk, és az éhínség idején is eledelt ad nekik. Míg a gonoszok az éhségtől és a ragálytól elpusztulnak, az igazakat angyalok védik, és kielégítik szükségleteiket. Annak, „aki igazságban jár”, szól az ígéret: „Kenyerét megkapja, vize el nem fogy.” „A nyomorultak és szegények keresnek vizet, de nincs, nyelvük a szomjúságban elepedt: én, az Úr, meghallgatom őket, én, Izrael Istene, nem hagyom el őket” (Ésa. 33:15–16; 41:17)." {GC 629.2}<br>
@@ -1621,7 +1618,7 @@ Ezután jön szó szerint Jézus második eljövetele. "... Ezt az eljövetelt n
 </details>
 
 <details><summary>
-Ezután következik, a még fel nem támadt szentek feltámadása.
+Ezután következik a még fel nem támadt szentek feltámadása.
 </summary>
 "A föld rázkódása, a villámok cikázása és az ég zengése közepette hívja elő Isten Fia az alvó szenteket. Kezét az ég felé emeli, és az igazak sírjára tekintve kiáltja: „Ébredjetek, ébredjetek, ébredjetek, ti, akik alusztok a porban, és keljetek fel!”. A halottak az egész földön meghallják ezt a hangot, és akik hallják – minden nemzetségből, ágazatból, nyelvből és népből mérhetetlen sokan életre kelnek. A halál tömlöcéből lépnek elő, hervadhatatlan dicsőségben. Lépésük zajától zeng a föld. „Halál! hol a te fullánkod? Pokol! hol a te diadalmad?” (I. Kor. 15:55) – kiáltják. Az élő igazak és a feltámadt szentek hangja boldog győzelmi kiáltásban olvad össze." {GC 644.2}
 </details>
